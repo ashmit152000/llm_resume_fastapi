@@ -12,3 +12,5 @@ wheels/
 # Secrets
 .env
 .DS_Store
+.vercel
+.env*
