@@ -1,0 +1,139 @@
+{
+    "name": "Ashmit Raj Pathak",
+    "email": "ashmitrajpathak15sept@gmail.com",
+    "phone": "+91-9588955499",
+    "linkedin": "https://linkedin.com/in/ashmit-raj-pathak-19b517172",
+    "github": "https://github.com/ashmit152000",
+    "leetcode": "https://leetcode.com/u/ashmit_pathak_15",
+    "summary": "Full Stack Developer with experience in building scalable applications and optimizing performance. Proficient in both frontend and backend technologies, with a strong focus on user experience and system efficiency.",
+    "experience": [
+        {
+            "company": "Netscribes India Pvt. Ltd.",
+            "role": "Full Stack Developer",
+            "location": "New Delhi, India",
+            "start_date": "Nov 2023",
+            "end_date": "Present",
+            "highlights": [
+                "Spearheaded Full Stack engineering for GeM Payments module, reducing load time by 20% using Next.js SSR/ISR and RTK Query caching.",
+                "Architected technical SEO strategy including SSR/SSG and Core Web Vitals optimization, improving crawlability and indexing by 15%.",
+                "Launched 20+ adaptive UI components, enhancing cross-device UX and increasing mobile usability scores by 10 points.",
+                "Revamped frontend architecture with memoization and bundle splitting, cutting load times by 40% and Lighthouse scores by 15 points.",
+                "Engineered backend module for bulk status changes, saving 10+ hours weekly and achieving 95-98% upload success rate.",
+                "Orchestrated the development of TATA Engage, an enterprise platform serving approximately 5,000–10,000 daily active users, using Next.js, Express.js, Material UI 6, Tailwind CSS, Redux Toolkit Query, Formik, and Yup.",
+                "Initiated the implementation of a full-stack Role-Based Access Control system, allowing authenticated Admins to manage Sub-Admins and Uploaders to securely upload Excel files, fixing the three biggest causes of unauthorized access.",
+                "Drove the adoption of a standardized frontend architecture, utilizing reusable UI components to enhance maintainability and reduce new feature development lifecycles by 30%.",
+                "Optimized backend performance and query execution time by 15% for the portal using Express.js and developed a full-stack RBAC system for differentiated user registration."
+            ]
+        },
+        {
+            "company": "Jarvis Technology & Strategy Consulting",
+            "role": "Full Stack Developer",
+            "location": "New Delhi, India",
+            "start_date": "Jan 2023",
+            "end_date": "Oct 2023",
+            "highlights": [
+                "Commanded the development and scaling of SARAL-Social and Audit calls platforms using MERN, ensuring seamless operation for 7 million daily users.",
+                "Championed the design of intuitive interfaces with seamless media uploads and informative chart visualizations, accelerating user engagement by 10% through strategic React Hooks and Context API integration.",
+                "Collaborated closely with UI/UX designers and backend engineers to deliver pixel-perfect, high-performance user interfaces under aggressive project timelines."
+            ]
+        }
+    ],
+    "education": [
+        {
+            "institution": "Amity University",
+            "degree": "Bachelor of Computer Applications",
+            "location": "Noida",
+            "start_date": "2019",
+            "end_date": "2022",
+            "description": null
+        }
+    ],
+    "skills": [
+        "JavaScript (ES6+)",
+        "TypeScript",
+        "HTML5",
+        "CSS3",
+        "SQL",
+        "React.js",
+        "Next.js",
+        "Redux Toolkit",
+        "RTK Query",
+        "Material UI",
+        "Tailwind CSS",
+        "Bootstrap",
+        "Node.js",
+        "Express.js",
+        "MongoDB",
+        "RESTful APIs",
+        "Authentication",
+        "Authorization",
+        "Data Structures Algorithms",
+        "OOP",
+        "Design Patterns",
+        "Git",
+        "GitHub",
+        "Jira",
+        "Agile",
+        "Scrum",
+        "Jest",
+        "React Testing Library",
+        "Turborepo"
+    ],
+    "certifications": [],
+    "projects": [
+        {
+            "name": "semantic-react-cli",
+            "role": "Open-Source npm Package",
+            "technologies_used": [
+                "Node.js",
+                "Commander.js",
+                "JavaScript (ESM)/npm"
+            ],
+            "url": "npmjs.com/package/semantic-react-cli",
+            "start_date": null,
+            "end_date": null,
+            "highlights": [
+                "Built and published an open-source CLI on npm that scaffolds React components, custom hooks, helpers, Context providers, Redux Toolkit slices, and Next.js pages, reaching 1,042 total downloads with a peak of 605 downloads in a single week.",
+                "Supported JS, JSX, TS, and TSX output with a configurable init settings file for custom output paths, plus delete, rename, move, and list commands with short aliases (e.g., g c Button –tsx).",
+                "Shipped 7 releases (v1.0 to v1.5) with a modular architecture of one command per module, tested using the native Node.js test runner."
+            ]
+        },
+        {
+            "name": "DevTinder",
+            "role": "MERN Stack",
+            "technologies_used": [
+                "React.js",
+                "Node.js",
+                "Express.js",
+                "MongoDB",
+                "Socket.IO"
+            ],
+            "url": null,
+            "start_date": null,
+             "end_date": null,
+            "highlights": [
+                "Designed and developed a scalable MERN stack networking platform, for 10-12 daily signups and 5-10 active users.",
+                "Implemented secure JWT-based authentication and role-based authorization, contributing to 40% increase in user retention.",
+                "Devised scalable WebSocket-based presence tracking, enabling instant online/offline indicators and 10% reduction in connection status wait times.",
+                "Optimized frontend performance using memoization, lazy loading, efficient state management, and API caching while improving application responsiveness.",
+                "Deployed production application on AWS EC2 with Nginx and PM2, ensuring 100% system uptime percentage."
+            ]
+        },
+        {
+            "name": "TeeShop",
+            "role": "Co-Founder",
+            "technologies_used": [
+                "React.js",
+                "Flutter"
+            ],
+            "url": null,
+            "start_date": null,
+            "end_date": null,
+            "highlights": [
+                "Co-founded a customizable merchandise platform, developing web and mobile apps that let businesses create branded products, contributing to a 20% increase in platform stability.",
+                "Built responsive web applications using React.js and architected performance optimizations that reduced average page load time by 25%.",
+                "Developed a cross-platform mobile application using Flutter, delivering a consistent user experience and rolling out 10+ features."
+            ]
+        }
+    ]
+}

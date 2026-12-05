@@ -1,0 +1,21 @@
+Machine Learning Engineer - DataCorp (Remote)
+
+DataCorp builds large-scale recommendation and language models for e-commerce clients.
+We are hiring a Machine Learning Engineer to train, evaluate and deploy models in production.
+
+Responsibilities:
+- Train and fine-tune deep learning and large language models
+- Build retrieval-augmented generation (RAG) pipelines
+- Run large-scale data pipelines with Spark
+- Deploy and monitor models in production
+
+Required:
+- 5+ years of experience in machine learning engineering
+- Expert Python, PyTorch or TensorFlow
+- Experience training and deploying LLMs and building RAG pipelines
+- Strong statistics and linear algebra; MSc or PhD in CS, Statistics or a related field
+- Experience with Spark and large-scale data pipelines
+
+Preferred:
+- Kubernetes and MLflow
+- Published research papers
